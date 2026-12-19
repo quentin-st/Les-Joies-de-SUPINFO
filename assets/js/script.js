@@ -15,7 +15,7 @@ $(document).ready(function() {
 	report();
 });
 
-$(window).load(function() {
+$(window).on('load', function() {
 	/* SOCIAL BUTTONS */
 	// Twitter buttons
 	window.twttr = (function(d, s, id) {
